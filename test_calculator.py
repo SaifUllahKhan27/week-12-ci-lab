@@ -15,6 +15,7 @@ class CalculatorTests(unittest.TestCase):
     def test_multiply(self):
         self.assertEqual(multiply(6, 4), 24)
         self.assertEqual(multiply(-6, 4), -24)
+        self.assertEqual(multiply(6, 0), 0)
 
 
 if __name__ == "__main__":
